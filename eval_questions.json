@@ -1,0 +1,12 @@
+[
+ {"question": "How many days of paid annual leave do employees get?", "source": "leave_policy.md", "expected": "18 days"},
+ {"question": "How many unused leave days can be carried forward?", "source": "leave_policy.md", "expected": "10 unused days"},
+ {"question": "When do I need a medical certificate for sick leave?", "source": "leave_policy.md", "expected": "2 consecutive days"},
+ {"question": "How long must a password be?", "source": "it_security.md", "expected": "12 characters"},
+ {"question": "What should I do if my laptop is stolen?", "source": "it_security.md", "expected": "2 hours"},
+ {"question": "How long does the probation period last?", "source": "onboarding.md", "expected": "90 days"},
+ {"question": "How much can I claim for learning courses?", "source": "onboarding.md", "expected": "15,000"},
+ {"question": "How many days per week can I work remotely?", "source": "onboarding.md", "expected": "2 days per week"},
+ {"question": "How long is paternity leave?", "source": "leave_policy.md", "expected": "2 weeks"},
+ {"question": "How often are performance reviews held?", "source": "onboarding.md", "expected": "twice a year"}
+]
